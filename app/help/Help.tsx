@@ -42,7 +42,7 @@ export default function Help({ isLoggedIn }: HelpProps) {
 
               <Link
                 href={isLoggedIn ? "/createPage" : "/loginPage"}
-                className="bg-[#12121e] w-full h-35 rounded-xl flex items-center justify-center">
+                className="bg-[#12121e] w-full h-35 rounded-xl flex items-center justify-center"> 
               
                 Create course
               </Link>
